@@ -1,3 +1,4 @@
+# Adding a user to the repository
 <img width="1294" alt="image" src="https://user-images.githubusercontent.com/128883589/227878321-058a445f-6865-415a-95b0-0ef2d4b02597.png">
 
 1. Make sure you're in the correct repository.
@@ -18,3 +19,14 @@ They will receive an email with the invitation to join the repository:
 
 <img width="443" alt="image" src="https://user-images.githubusercontent.com/128883589/227879749-7467acf5-446b-48a8-88ab-e29932be531d.png">
 
+
+***
+
+# Removing a user from the repository
+
+<img width="1294" alt="image" src="https://user-images.githubusercontent.com/128883589/227878321-058a445f-6865-415a-95b0-0ef2d4b02597.png">
+
+1. Make sure you're in the correct repository.
+2. Go to `Settings`
+3. Click on `Collaborators`
+4. Click on `Remove` next to their name and confirm.
