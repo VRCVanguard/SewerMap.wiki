@@ -52,4 +52,4 @@ Your changes are now uploaded and will reflect into the world within a few minut
 
 > 5. Once committed you still need to `Push` (aka upload) your changes. Click on `Push origin` (or press `CTRL + P`) on the home screen of the repo.
 
-Your changes are now uploaded and will reflect into the world within a few minutes.
+Your changes are now uploaded and will reflect into the world within a few minutes. **Posters will not update automatically when you already have an instance open! Manually update the posters by pressing the `Update posters`-button in the staff room.**
