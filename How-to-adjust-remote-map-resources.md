@@ -43,7 +43,13 @@ Your changes are now uploaded and will reflect into the world within a few minut
 
 > 2. Navigate to the `Web` folder
 
-> 3. Copy and replace the poster(s). Both posters need to be called `1.png` & `2.png` respectively. **This is case-sensitive!**
+> 3. Copy and replace the poster(s). Both posters need to be called `1.png` & `2.png` respectively. 
+
+**‼️ This is case-sensitive!** 
+
+**‼️ The maximum image size is 2048 by 2048 pixels!** 
+
+[Please keep a close eye to VRChat's restrictions on remote image loading.](https://docs.vrchat.com/docs/image-loading)
 
 > 4. GitHub Desktop will detect any changes made to the files in the repository. Describe what you changed and click `Commit to main`.
 
