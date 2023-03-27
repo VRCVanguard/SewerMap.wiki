@@ -33,4 +33,4 @@ They will receive an email with the invitation to join the repository:
 
 <img width="585" alt="image" src="https://user-images.githubusercontent.com/128883589/227881010-42d27f98-af1b-47a0-b812-9d07f8003183.png">
 
-_Accidentally removed the wrong user? Follow the above steps to add them again._
+_Accidentally removed the wrong user? Follow the [above](https://github.com/VRCVanguard/SewerMap/wiki/Repository-user-management#adding-a-user-to-the-repository) steps to add them again._
