@@ -61,3 +61,6 @@ Your changes are now uploaded and will reflect into the world within a few minut
 Your changes are now uploaded and will reflect into the world within a few minutes. 
 
 **Posters will not update automatically when you already have an instance open! Manually update the posters by pressing the `Manual Poster Update`-button in the staff room.**
+
+# View current uploaded resources
+You can see the currently uploaded posters and staff list [here](https://vrcvanguard.github.io/SewerMap/).
