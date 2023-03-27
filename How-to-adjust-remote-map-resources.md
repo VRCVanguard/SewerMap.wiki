@@ -1,0 +1,52 @@
+# Setting up GitHub Desktop
+## Make sure you have received access to the repository as a collaborator first!
+
+> 1. Download [Github Desktop](https://desktop.github.com/) & log in with your personal GitHub account.
+
+
+<img width="718" alt="image" src="https://user-images.githubusercontent.com/128883589/227882791-be19f5df-652d-44b6-ac23-ed051e9f9336.png">
+
+> 2. Search for the SewerMap repository, select it and click **`Clone VRCVanguard/SewerMap`**
+
+
+<img width="373" alt="image" src="https://user-images.githubusercontent.com/128883589/227883734-dc42e29d-fb0a-4d2c-a850-2ad954440e58.png">
+
+> 3. Choose where you want to save it on your local computer and click ´Clone´.
+
+
+<img width="717" alt="image" src="https://user-images.githubusercontent.com/128883589/227883974-917e47b5-d7a3-44ed-9962-6a6cdb0a8129.png">
+
+> 4. You should see something like this.
+
+***
+
+# Editing the staff list
+
+<img width="717" alt="image" src="https://user-images.githubusercontent.com/128883589/227883974-917e47b5-d7a3-44ed-9962-6a6cdb0a8129.png">
+
+> 1. Open GitHub Desktop, go to the SewerMap repository and click `Show in Explorer` (or press `CTRL + Shift + F`)
+
+
+<img width="266" alt="image" src="https://user-images.githubusercontent.com/128883589/227884785-163d500c-f501-44d0-87ca-46d335f24dc2.png">
+
+> 2. Navigate to the `Web` folder
+
+
+<img width="186" alt="image" src="https://user-images.githubusercontent.com/128883589/227885259-2967a895-f482-43cc-b8ed-ef726fd22ae8.png">
+
+> 3. Edit the `StaffList.txt` file. One name per line.
+
+__‼️ Does the person's username you want to add look like this: `geoid ジオイドVRC` or does it have special (non-alphanumerical) characters?__
+ [Watch this timestamped YouTube video](https://www.youtube.com/watch?v=IxWnYm8f7AA&t=795s)
+
+
+<img width="717" alt="image" src="https://user-images.githubusercontent.com/128883589/227889434-bae42b98-3107-4a68-8f11-c4cf573f1a8d.png">
+
+> 4. GitHub Desktop will detect any changes made to the files in the repository. Describe what you changed and click `Commit to main`.
+
+
+<img width="455" alt="image" src="https://user-images.githubusercontent.com/128883589/227890152-b292abc6-d8d7-4c3b-8458-a69686cffae6.png">
+
+> 5. Once committed you still need to `Push` (aka upload) your changes. Click on `Push origin` (or press `CTRL + P`) on the home screen of the repo.
+
+Your changes are now uploaded and will reflect into the world within a few minutes.
