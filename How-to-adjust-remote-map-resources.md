@@ -60,4 +60,4 @@ Your changes are now uploaded and will reflect into the world within a few minut
 
 Your changes are now uploaded and will reflect into the world within a few minutes. 
 
-**Posters will not update automatically when you already have an instance open! Manually update the posters by pressing the `Update posters`-button in the staff room.**
+**Posters will not update automatically when you already have an instance open! Manually update the posters by pressing the `Manual Poster Update`-button in the staff room.**
