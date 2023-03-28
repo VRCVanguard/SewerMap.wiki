@@ -34,7 +34,7 @@ Your changes are now uploaded and will reflect into the world within a few minut
 
 # Switch out posters
 
-_ℹ️ The precise mesh size per poster mesh is A0 in portrait._
+_ℹ️ The precise mesh size per poster mesh is [A0 in portrait](https://cdn.discordapp.com/attachments/905979190363443241/1090317626590380133/A-formaten.png)._
 
 <img width="717" alt="image" src="https://user-images.githubusercontent.com/128883589/227883974-917e47b5-d7a3-44ed-9962-6a6cdb0a8129.png">
 
