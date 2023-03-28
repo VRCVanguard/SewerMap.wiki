@@ -34,6 +34,8 @@ Your changes are now uploaded and will reflect into the world within a few minut
 
 # Switch out posters
 
+_ℹ️ The precise mesh size per poster mesh is A0 in portrait._
+
 <img width="717" alt="image" src="https://user-images.githubusercontent.com/128883589/227883974-917e47b5-d7a3-44ed-9962-6a6cdb0a8129.png">
 
 > 1. Open GitHub Desktop, go to the SewerMap repository and click `Show in Explorer` (or press `CTRL + Shift + F`)
@@ -48,7 +50,6 @@ Your changes are now uploaded and will reflect into the world within a few minut
 **‼️ This is case-sensitive!** 
 
 **‼️ The maximum image size is 2048 by 2048 pixels!** 
-_ℹ️ The precise mesh size per poster mesh is A0 in portrait._
 
 [Please keep a close eye to VRChat's restrictions on remote image loading.](https://docs.vrchat.com/docs/image-loading)
 
