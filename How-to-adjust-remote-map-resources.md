@@ -48,6 +48,7 @@ Your changes are now uploaded and will reflect into the world within a few minut
 **‼️ This is case-sensitive!** 
 
 **‼️ The maximum image size is 2048 by 2048 pixels!** 
+_ℹ️ The precise mesh size per poster mesh is A0 in portrait._
 
 [Please keep a close eye to VRChat's restrictions on remote image loading.](https://docs.vrchat.com/docs/image-loading)
 
