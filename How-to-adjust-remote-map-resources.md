@@ -1,5 +1,7 @@
 # Editing the staff list
 
+_ℹ️ The staff list gets re-downloaded every minute in-game._
+
 <img width="717" alt="image" src="https://user-images.githubusercontent.com/128883589/227883974-917e47b5-d7a3-44ed-9962-6a6cdb0a8129.png">
 
 > 1. Open GitHub Desktop, go to the SewerMap repository and click `Show in Explorer` (or press `CTRL + Shift + F`)
